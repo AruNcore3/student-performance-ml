@@ -1,0 +1,16 @@
+{
+  "rows": [
+    {
+      "age": 17,
+      "gender": "female",
+      "school_type": "public",
+      "parent_education": "bachelor",
+      "study_hours": 3.5,
+      "attendance_percentage": 92,
+      "internet_access": "yes",
+      "travel_time": "short",
+      "extra_activities": "yes",
+      "study_method": "group"
+    }
+  ]
+}
